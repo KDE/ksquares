@@ -4,13 +4,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksquares\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:01+0000\n"
-"PO-Revision-Date: 2024-10-20 11:45+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -94,7 +95,7 @@ msgstr "Mezglu punktu krāsa"
 #: ksquares.kcfg:52
 #, kde-format
 msgid "Feint Line Color"
-msgstr "Raustīto līniju krāsa"
+msgstr "Blāvo līniju krāsa"
 
 #. i18n: ectx: label, entry (LineColor), group (Display)
 #: ksquares.kcfg:57
@@ -201,7 +202,7 @@ msgstr ""
 #: main.cpp:32
 #, kde-format
 msgid "(C) 2006-2007 Matt Williams"
-msgstr "(C) 2006—2007 Matt Williams"
+msgstr "(C) 2006–2007 Matt Williams"
 
 #: main.cpp:35
 #, kde-format
@@ -211,7 +212,7 @@ msgstr "Matt Williams"
 #: main.cpp:35
 #, kde-format
 msgid "Original creator and maintainer"
-msgstr "Sākotnējās versijas veidotājs un uzturētājs."
+msgstr "Sākotnējās versijas veidotājs un uzturētājs"
 
 #: main.cpp:36
 #, kde-format
@@ -478,7 +479,7 @@ msgstr "Krāsas"
 #: prefs_display.ui:28
 #, kde-format
 msgid "Color of the drawn background"
-msgstr "Izkrāsot uzzīmēto fonu"
+msgstr "Uzzīmētā fona krāsa"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: prefs_display.ui:31
@@ -502,13 +503,13 @@ msgstr "Centra punkta krāsa:"
 #: prefs_display.ui:60
 #, kde-format
 msgid "Color of the feintly drawn lines"
-msgstr "Raustīto līniju krāsa"
+msgstr "Blāvi uzzīmēto līniju krāsa"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: prefs_display.ui:63
 #, kde-format
 msgid "Feint line color:"
-msgstr "Raustītājs līnijas krāsa:"
+msgstr "Blāvo līniju krāsa:"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, label)
 #: prefs_display.ui:76
@@ -551,7 +552,7 @@ msgstr "Punkti"
 #: scoreswidget.ui:19
 #, kde-format
 msgid "Scoreboard"
-msgstr "Labākie rezultāti"
+msgstr "Rezultātu tabula"
 
 #~ msgid "Online rankings"
 #~ msgstr "Tiešsaistes vērtējumi"
